@@ -1,0 +1,48 @@
+fruits = ["apple","banana","cherry"]
+print(fruits[0])
+print(fruits[1])
+print(fruits[2])
+
+#change list items
+fruits =  ["apple","banana","cherry"]
+fruits[1] = "mango"
+print(fruits)
+
+#replace value in a list
+numbers = [10, 20, 30, 40]
+numbers[1] = 99
+print(numbers)
+
+
+
+#append item to the list
+fruits = ["apple","banana","cherry"]
+fruits.append("mango")
+print(fruits)
+
+#extend item to the list
+
+fruits = ["apple","banana","cherry"]
+fruits.extend(["mango", "orange"])
+print(fruits)
+
+
+#remove item from a list
+fruits = ["apple","banana","cherry"]
+fruits.remove("banana")
+print(fruits)
+
+
+#clear entire list
+
+fruits = ["apple","banana","cherry"]
+fruits.clear()
+print(fruits)
+
+
+#insert item list
+
+fruits = ["apple","banana","cherry"]
+fruits.insert(1, "mango")
+print(fruits)
+
